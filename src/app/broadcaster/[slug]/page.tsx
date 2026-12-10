@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Link from "next/link";
+import TrackedLink from "./TrackedLink";
 import { broadcasters } from "@/data/broadcasters";
 
 export function generateStaticParams() {
@@ -50,10 +51,7 @@ export default async function BroadcasterPage(
       </section>
 
       <p>
-        {/* TODO: wire click tracking the same way src\app\page.tsx does it. /api/track is POST-only; a plain href will not record the click. */}
-        <a href={b.url} rel="nofollow sponsored" target="_blank">
-          Open {b.name}
-        </a>
+        <TrackedLink href={b.url} label={b.name}>Open {b.name}</TrackedLink>
       </p>
     </article>
   );

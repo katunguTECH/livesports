@@ -19,6 +19,9 @@ import TournamentCard from "@/components/TournamentCard";
 import RegionSelector from "@/components/RegionSelector";
 import SportTabs from "@/components/SportTabs";
 import type { SportKey, SportTabKey } from "@/lib/leagues";
+export const metadata = {
+  alternates: { canonical: "https://sports4.life/" },
+};
 
 const VALID_SPORTS: SportKey[] = [
   "soccer",
