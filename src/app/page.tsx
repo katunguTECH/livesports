@@ -1,4 +1,4 @@
-
+﻿
 import { headers } from "next/headers";
 import { cache, Suspense } from "react";
 import {
@@ -18,6 +18,7 @@ import EventCard from "@/components/EventCard";
 import TournamentCard from "@/components/TournamentCard";
 import RegionSelector from "@/components/RegionSelector";
 import SportTabs from "@/components/SportTabs";
+import FeaturedFight from "@/components/FeaturedFight";
 import type { SportKey, SportTabKey } from "@/lib/leagues";
 export const metadata = {
   alternates: { canonical: "https://sports4.life/" },
@@ -488,6 +489,7 @@ export default async function HomePage({
 
   return (
     <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <FeaturedFight />
       <Hero
         detectedCountry={detectedCountry}
         showingCountry={countryCode}
