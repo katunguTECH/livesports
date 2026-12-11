@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 
 // EDIT THESE TWO LINES
 const FIGHT_START_UTC = "2026-12-11T20:00:00Z"; // 23:00 EAT = 20:00 UTC (change the date if needed)
-const FIGHT_URL = "https://REPLACE-WITH-OFFICIAL-BROADCASTER-LINK";
+const FIGHT_URL = "https://www.viprow.lc/boxing/tyson-fury-vs-anthony-joshua-online-stream-1";
 
 export default function FeaturedFight() {
   const [show, setShow] = useState(false);
@@ -24,6 +24,7 @@ export default function FeaturedFight() {
     </a>
   );
 }
+
 
 
 
